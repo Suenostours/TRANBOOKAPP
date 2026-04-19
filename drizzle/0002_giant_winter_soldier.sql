@@ -1,0 +1,1 @@
+ALTER TABLE `bookings` ADD `bookingType` enum('private','shared') DEFAULT 'private' NOT NULL;
